@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #e7176e, #642b51, #be0d98e7);
+    color: #fff;
+    min-height: 100vh;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(201, 66, 172, 0.034);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    border-radius: 10px;
+}
+
+.logo {
+    justify-content: start;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #f15fa3;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #f15bb5;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+.hero h2 {
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+    color: #bbb;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(90deg, #993585, #9b5de5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.stat span {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: #bbb;
+}
